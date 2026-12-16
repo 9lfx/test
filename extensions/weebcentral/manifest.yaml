@@ -1,0 +1,12 @@
+id: weebcentral
+name: Weeb Central
+version: 1.0.0
+author: Ported from keiyoushi (WeebCentral)
+icon: https://weebcentral.com/favicon.ico
+
+main: main.js
+type: manga
+
+language: en
+nsfw: false
+skip_default_processing: false

@@ -1,0 +1,10 @@
+id: gutenberg
+name: Project Gutenberg
+version: 1.0.0
+author: dot-fx
+icon: https://www.gutenberg.org/gutenberg/favicon.ico
+main: gutenberg.js
+type: novel
+language: multi
+nsfw: false
+skip_default_processing: true

@@ -1,0 +1,11 @@
+id: nyaa
+name: nyaa
+version: 0.0.1
+author: lena
+type: torrent
+main: nyaa.js
+icon: null
+language: en
+nsfw: false
+skip_default_processing: false
+settings: []

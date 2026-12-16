@@ -1,0 +1,99 @@
+{
+  "extensions": [
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "version": "1.0.0",
+      "author": "Ported from yuzono (AniZone)",
+      "ext_type": "anime",
+      "language": "en",
+      "nsfw": false,
+      "main": "anizone.js",
+      "icon": "https://anizone.to/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/anizone/manifest.yaml"
+    },
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "version": "1.0.0",
+      "author": "9lfx",
+      "ext_type": "novel",
+      "language": "multi",
+      "nsfw": false,
+      "main": "gutenberg.js",
+      "icon": "https://www.gutenberg.org/gutenberg/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/gutenberg/manifest.yaml"
+    },
+    {
+      "id": "hentaimama",
+      "name": "HentaiMama",
+      "version": "1.0.0",
+      "author": "Ported from keiyoushi (HentaiMama)",
+      "ext_type": "anime",
+      "language": "en",
+      "nsfw": true,
+      "main": "index.js",
+      "icon": "https://hentaimama.io/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/hentaimama/manifest.yaml"
+    },
+    {
+      "id": "nhentaixxx",
+      "name": "NHentai.xxx",
+      "version": "1.0.0",
+      "author": "Ported from keiyoushi (GalleryAdults / NHentaiXXX)",
+      "ext_type": "manga",
+      "language": "all",
+      "nsfw": true,
+      "main": "main.js",
+      "icon": "https://nhentai.xxx/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/nhentaixxx/manifest.yaml"
+    },
+    {
+      "id": "novelfire",
+      "name": "NovelFire",
+      "version": "1.0.0",
+      "author": "lena",
+      "ext_type": "novel",
+      "language": "en",
+      "nsfw": false,
+      "main": "novelfire.js",
+      "icon": "https://novelfire.net/logo.ico?v=11.1.4",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/novelfire/manifest.yaml"
+    },
+    {
+      "id": "nyaa",
+      "name": "nyaa",
+      "version": "0.0.1",
+      "author": "lena",
+      "ext_type": "torrent",
+      "language": "en",
+      "nsfw": false,
+      "main": "nyaa.js",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/nyaa/manifest.yaml"
+    },
+    {
+      "id": "wattpad",
+      "name": "Wattpad",
+      "version": "1.0.0",
+      "author": "dot-fx",
+      "ext_type": "novel",
+      "language": "multi",
+      "nsfw": false,
+      "main": "wattpad.js",
+      "icon": "https://www.wattpad.com/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/wattpad/manifest.yaml"
+    },
+    {
+      "id": "weebcentral",
+      "name": "Weeb Central",
+      "version": "1.0.0",
+      "author": "Ported from keiyoushi (WeebCentral)",
+      "ext_type": "manga",
+      "language": "en",
+      "nsfw": false,
+      "main": "main.js",
+      "icon": "https://weebcentral.com/favicon.ico",
+      "manifestUrl": "https://raw.githubusercontent.com/9lfx/test/refs/heads/master/extensions/weebcentral/manifest.yaml"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+id: hentaimama
+name: HentaiMama
+version: 1.0.0
+author: Ported from keiyoushi (HentaiMama)
+icon: https://hentaimama.io/favicon.ico
+
+main: index.js
+type: anime
+
+language: en
+nsfw: true
+
+settings:
+  - key: quality
+    label: Preferred quality (direct files only, not HLS streams)
+    type: select
+    default: "1080p"
+    options:
+      - label: 1080p
+        value: "1080p"
+      - label: 720p
+        value: "720p"
+      - label: 480p
+        value: "480p"

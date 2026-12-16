@@ -1,0 +1,32 @@
+id: nhentaixxx
+name: NHentai.xxx
+version: 1.0.0
+author: Ported from keiyoushi (GalleryAdults / NHentaiXXX)
+icon: https://nhentai.xxx/favicon.ico
+
+main: main.js
+type: manga
+
+language: all
+nsfw: true
+# doujinshi-only source, not matchable against Anilist / MAL / Kitsu
+skip_default_processing: true
+
+settings:
+  - key: language
+    label: Language
+    type: select
+    default: "en"
+    options:
+      - label: English
+        value: "en"
+      - label: Japanese
+        value: "ja"
+      - label: Chinese
+        value: "zh"
+      - label: All languages
+        value: "all"
+  - key: shortTitle
+    label: Display short titles
+    type: boolean
+    default: false

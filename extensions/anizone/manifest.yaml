@@ -1,0 +1,23 @@
+id: anizone
+name: AniZone
+version: 1.0.0
+author: Ported from yuzono (AniZone)
+icon: https://anizone.to/favicon.ico
+
+main: anizone.js
+type: anime
+
+language: en
+nsfw: false
+skip_default_processing: false
+
+settings:
+  - key: titleLang
+    label: Preferred title language
+    type: select
+    default: "1"
+    options:
+      - label: English
+        value: "1"
+      - label: Romaji
+        value: "5"

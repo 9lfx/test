@@ -1,0 +1,10 @@
+id: novelfire
+name: NovelFire
+version: 1.0.0
+author: lena
+icon: https://novelfire.net/logo.ico?v=11.1.4
+main: novelfire.js
+type: novel
+language: en
+nsfw: false
+skip_default_processing: false
