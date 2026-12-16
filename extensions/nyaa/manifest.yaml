@@ -1,7 +1,7 @@
 id: nyaa
 name: nyaa
-version: 0.0.1
-author: lena
+version: 1.0.0
+author: 9lfx
 type: torrent
 main: nyaa.js
 icon: null

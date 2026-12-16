@@ -1,7 +1,7 @@
 id: gutenberg
 name: Project Gutenberg
 version: 1.0.0
-author: dot-fx
+author: 9lfx
 icon: https://www.gutenberg.org/gutenberg/favicon.ico
 main: gutenberg.js
 type: novel

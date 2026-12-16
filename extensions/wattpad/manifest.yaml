@@ -1,7 +1,7 @@
 id: wattpad
 name: Wattpad
 version: "1.0.0"
-author: dot-fx
+author: 9lfx
 type: novel
 main: wattpad.js
 icon: https://www.wattpad.com/favicon.ico

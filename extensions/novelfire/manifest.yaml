@@ -1,7 +1,7 @@
 id: novelfire
 name: NovelFire
 version: 1.0.0
-author: lena
+author: 9lfx
 icon: https://novelfire.net/logo.ico?v=11.1.4
 main: novelfire.js
 type: novel
